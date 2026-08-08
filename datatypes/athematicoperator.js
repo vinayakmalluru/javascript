@@ -1,0 +1,9 @@
+let y=5
+console.log(x=3+y);
+console.log(x=5-y)
+console.log(x=2*y)
+console.log(x=5/y)
+console.log(x=5%y)
+console.log(x=++y)
+let z=4
+console.log(x= --z)
