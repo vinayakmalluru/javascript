@@ -109,36 +109,36 @@
 // let data = "Welcome to JavaScript"
 // console.log(data.replace('JavaScript','React'));
 
-// let name = "Revanth is Boy Boy"
-// console.log(name.replace('Boy','Girl'));
+let name = "Revanth is Boy Boy"
+console.log(name.replace('Boy','Girl'));
 
-// console.log(name.replaceAll('Boy','Girl'));
+console.log(name.replaceAll('Boy','Girl'));
 
 //*toString
-// let str = new String("Hello World")
-// console.log(typeof str.toString());
+let str = new String("Hello World")
+console.log(typeof str.toString());
 
 //* Slice SubString
-// let data = "Welcome TO JavaScript"
-// console.log(data.slice(8));
-// console.log(data.substring(8));
-// console.log(data.slice(8,18));
-// console.log(data.substring(8,18));
-// console.log(data.substring(26));
+let data = "Welcome TO JavaScript"
+console.log(data.slice(8));
+console.log(data.substring(8));
+console.log(data.slice(8,18));
+console.log(data.substring(8,18));
+console.log(data.substring(26));
 
 //&Replace remove all the spaces from the String
-let data = "Welcome to JavaScript"
-console.log(data.replaceAll(" ",""));
+// let data = "Welcome to JavaScript"
+// console.log(data.replaceAll(" ",""));
 
 //&remove wel from the string
-console.log(data.replace("Wel",""));
+// console.log(data.replace("Wel",""));
 
 //&remove first and last characters from the string
-console.log(data.slice(1,-1));
+// console.log(data.slice(1,-1));
  
 //&check wheter the first char and last char are same
-let str = "madam";
-if (str[0] === str[str.length - 1])
+// let str = "madam";
+// if (str[0] === str[str.length - 1])
 
 //&count how many a are available in a string occured
 // count = o
@@ -150,13 +150,13 @@ if (str[0] === str[str.length - 1])
 // console.log("Number of a:", count);
 
 //&replace space with backslash
-console.log(data.replaceAll(" ",'/'));
+// console.log(data.replaceAll(" ",'/'));
 
 //&find the middle characterof the string
 
 
 //&change only the first char to upper case
-console.log(data[0].toUpperCase()+data.slice(1));
+// console.log(data[0].toUpperCase()+data.slice(1));
 
 //&swap the first char and last char
-console.log(data[data.length-1]+data.slice(1,-1)+data[0]);
+// console.log(data[data.length-1]+data.slice(1,-1)+data[0]);
